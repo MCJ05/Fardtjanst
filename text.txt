@@ -1,8 +1,13 @@
 WEBBPLATS_ FÄRDTJÄNST
+
 Startsida - INDEX
+- vad färdtjänst är
+- ansök om färdtjänst
+...
 
 2:a sidan - RESETIDER
+- tiderna och priser för frädtjänst i Sundsvalls kommun
+...
 
-3:e sidan - ANSÖK OM FÄRDTJÄNST
-
-4:e sidan - FORMULÄR
+3:e sidan - FORMULÄR
+- bokningsformuläret för att boka sin resa
