@@ -2,6 +2,10 @@ WEBBPLATS_ FÄRDTJÄNST
 
 Startsida - INDEX
 - vad färdtjänst är
+Färdtjänst är en transportform för personer som har svårigheter att förflytta sig på egen hand eller med kommunaltrafiken.
+...
+Färdtjänst erbjuds till personer med funktionshinner (fysiska, psykiska eller medicinska) samt personer med väsentliga svårigheter att fördlytta sig på egen hand
+
 - ansök om färdtjänst
 ...
 
